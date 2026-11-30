@@ -82,8 +82,62 @@ This is a recorded test, not a guarantee for all sites or future builds. Actual 
 
 Include the extension version, browser version, enabled lists and a reproducible example when reporting issues. Do not submit private browsing history or sensitive URLs. Respect upstream licenses and attribution.
 
+## Detailed filter and protection reference (documented v2.1.0)
+
+The documented release curated 18 core and optional filter lists to reduce duplication within MV3 resource limits.
+
+| Category | Included or optional lists |
+| --- | --- |
+| Regional | Lowji Shield Desktop (formerly Lowji194 Vietnam Filter), ABPVN List |
+| Core advertising | AdGuard Base Filter, EasyList, uBlock Filters (Ads & Unbreak), Peter Lowe |
+| Tracking | AdGuard Tracking Protection, AdGuard DNS Filter, EasyPrivacy, AdGuard URL Tracking Protection |
+| Security | uBlock Badware risks, Malicious URL Blocklist (URLhaus) |
+| Optional presets | AdGuard Mobile Ads, Block LAN Intrusion, AdGuard Annoyances, AdGuard Social Media, EasyList Cookies & Overlays |
+
+The regional list names and enabled defaults may differ between builds. See the live filter dashboard for the installed configuration. The product does not include sponsored acceptable-ads exceptions or packaged paid subscriptions according to the original documentation.
+
+### Protection controls
+
+| Feature | Detailed behavior |
+| --- | --- |
+| Popup | Toggle the current domain; temporary snooze and automatic re-enable; Basic, Optimal and Maximum filtering presets |
+| Element controls | Block or temporarily hide supported elements on a page |
+| Tracking parameters | Remove supported parameters such as utm_*, fbclid, gclid, yclid, mc_cid and igshid |
+| Stealth mode | Control selected ping, beacon and csp_report requests and selected third-party Referer / X-Client-Data headers, respecting exceptions |
+| Allowlist | Add, edit, import and export text lists |
+| Custom rules | Network rules, exceptions, cosmetic selectors and removeparam rules where supported |
+| Hidden elements | Manage locally saved CSS hiding rules per website |
+| User Scripts | Detect permission availability, display a warning and link to extension details |
+| Statistics | Daily charts disabled by default in the documented release; counters are local |
+| Appearance | Light, dark or system theme, with English and Vietnamese localization |
+| Author footer | Website and optional donation dialog |
+
+### Additional screenshots
+
+| About | Protection settings |
+| --- | --- |
+| ![About](docs/origin/about.png) | ![Protection settings](docs/origin/settings.png) |
+
+### Supported browser setup
+
+For Chrome, Edge, Brave and Cốc Cốc, use the appropriate extensions page (chrome://extensions, edge://extensions or coccoc://extensions). Extract the archive into a permanent location before loading it. The documented release archive was Origin-uBlock-2.1.0-chromium.zip; select the correct asset for the version you intend to install.
+
+The advanced custom URL lists and scriptlet/cosmetic capabilities depend on Allow User Scripts where the browser requires it. Review permissions in extension details. Some features may not work in every Chromium release.
+
+The recorded 130/130 result covered cosmetic filters, ad scripts, ad networks, analytics and telemetry in that particular test configuration. It is not a universal blocking guarantee.
+
+### Upstream dependencies
+
+The product remains based on gorhill/uBlock and includes separate notices for third-party UI dependencies such as Vue, Lucide and Tailwind CSS. Retain these notices when redistributing builds.
+
 ## License and attribution
 
 GPL-3.0 — [LICENSE.txt](LICENSE.txt). Unofficial fork of [gorhill/uBlock](https://github.com/gorhill/uBlock), copyright Raymond Hill and upstream contributors. See [README.upstream.md](README.upstream.md) and the bundled third-party notices. Not affiliated with uBlock Origin, AdGuard or Adblock Plus.
 
 Maintained independently by [The Loi](https://theloi.io.vn).
+
+## Support the project
+
+If this project is useful, consider starring the repository, reporting issues or supporting ongoing development.
+
+<p align="center"><a href="https://theloi.io.vn"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg" alt="Support the maintainer" width="240"></a></p>
