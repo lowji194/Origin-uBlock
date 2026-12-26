@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 $countFile = __DIR__ . '/downloads/apk-count.txt';
-$apkRelative = './downloads/Origin-uBlock-v1.0.5.apk';
+$apkRelative = './downloads/Origin-uBlock-v1.0.6.apk';
 
 header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
 header('Pragma: no-cache');
