@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Origin uBlock Pro — Fast, Private Ad Blocker for Chrome, Edge &amp; Android</title>
+  <meta
+    name="description"
+    content="Origin uBlock Pro blocks intrusive ads, pop-ups, and hidden trackers on Chrome, Edge, and Android — fast, free forever, and 100% private on your device."
+  />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="stylesheet" href="./styles.css?v=20261226a" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-badge">
+          <img src="./assets/logo.svg" alt="Origin uBlock Pro" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Origin uBlock Pro</span>
+          <small class="brand-sub" data-i18n="brandSub">Browser &amp; Android</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#install" data-i18n="navInstall">Install</a>
+        <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="./privacy/" data-i18n="navPolicy">Privacy Policy</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          id="langToggle"
+          class="lang-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Switch language"
+        >
+          <span class="lang-thumb" aria-hidden="true"></span>
+          <span class="lang-item" data-lang="vi" aria-hidden="true">
+            <svg class="lang-flag" viewBox="0 0 24 16">
+              <rect width="24" height="16" rx="2" fill="#da251d" />
+              <polygon
+                fill="#ff0"
+                points="12,3.2 13.15,6.75 16.88,6.75 13.86,8.94 15.02,12.48 12,10.29 8.98,12.48 10.14,8.94 7.12,6.75 10.85,6.75"
+              />
+            </svg>
+          </span>
+          <span class="lang-item" data-lang="en" aria-hidden="true">
+            <svg class="lang-flag" viewBox="0 0 24 16">
+              <clipPath id="gb-site-clip">
+                <rect width="24" height="16" rx="2" />
+              </clipPath>
+              <g clip-path="url(#gb-site-clip)">
+                <rect width="24" height="16" fill="#012169" />
+                <path d="M0,0 L24,16 M24,0 L0,16" stroke="#fff" stroke-width="3.2" />
+                <path d="M0,0 L24,16 M24,0 L0,16" stroke="#c8102e" stroke-width="1.6" />
+                <path d="M12,0 V16 M0,8 H24" stroke="#fff" stroke-width="5" />
+                <path d="M12,0 V16 M0,8 H24" stroke="#c8102e" stroke-width="3" />
+              </g>
+            </svg>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          id="themeToggle"
+          class="icon-btn"
+          aria-label="Toggle theme"
+          title="Toggle Light / Dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="download">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">100% Free · Zero Data Collection</span>
+          </div>
+
+          <h1 data-i18n="heroTitle">Clean browsing, zero trackers.</h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            Origin uBlock Pro removes intrusive banners, pop-ups, and hidden trackers across your desktop browser and every Android app — fast, lightweight, and completely private on your device.
+          </p>
+
+          <div class="download-panel">
+            <div class="download-row">
+              <a
+                class="btn btn-primary"
+                href="https://chromewebstore.google.com/detail/jfmpfneogfhofhiaioipbccfeccbmckj"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="store-logo-wrap" aria-hidden="true">
+                  <img src="./assets/chrome.svg" width="20" height="20" alt="" />
+                </span>
+                <span data-i18n="btnChrome">Add to Chrome</span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5" />
+                </svg>
+              </a>
+
+              <a
+                class="btn btn-edge"
+                href="https://microsoftedge.microsoft.com/addons/detail/lpmfdkfehgbbnggnpnlngjmbadagbmgb"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img class="store-logo-edge" src="./assets/edge.png" width="22" height="22" alt="" aria-hidden="true" />
+                <span data-i18n="btnEdge">Add to Edge</span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5" />
+                </svg>
+              </a>
+
+              <a
+                class="btn btn-firefox"
+                href="https://addons.mozilla.org/en-US/firefox/addon/origin-ublock-pro/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img class="store-logo-edge" src="./assets/firefox.png" width="22" height="22" alt="" aria-hidden="true" />
+                <span data-i18n="btnFirefox">Add to Firefox</span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="apk-box">
+              <a
+                class="btn btn-apk"
+                id="apkDownloadBtn"
+                href="./download-apk.php"
+                download="Origin-uBlock-v1.0.1.apk"
+              >
+                <span class="store-logo-android" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4483-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396" />
+                  </svg>
+                </span>
+                <span class="apk-btn-text">
+                  <strong data-i18n="btnApk">Download Android APK (v1.0.1)</strong>
+                  <small data-i18n="btnApkMeta">88 MB · Full-device protection · All features unlocked</small>
+                </span>
+                <span class="apk-count-pill" id="apkCountPill" hidden>
+                  <span id="apkCountValue">0</span> <span data-i18n="apkDownloadsLabel">downloads</span>
+                </span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 4v10M6 10l4 4 4-4M4 17h12" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-trust">
+            <span class="trust-chip">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="trustFree">Free forever</span>
+            </span>
+            <span class="trust-chip">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="trustNoAccount">No account needed</span>
+            </span>
+            <span class="trust-chip">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="trustPlatforms">Chrome · Edge · Android</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Interactive Device Preview -->
+        <div class="hero-preview">
+          <div class="preview-tabs" role="tablist" aria-label="Product preview">
+            <button type="button" class="preview-tab is-active" data-preview-target="desktop" role="tab" aria-selected="true" data-i18n="prevTabDesktop">
+              Desktop Extension
+            </button>
+            <button type="button" class="preview-tab" data-preview-target="android" role="tab" aria-selected="false" data-i18n="prevTabAndroid">
+              Android App
+            </button>
+          </div>
+
+          <div class="mock-stage" data-tilt>
+            <!-- Desktop Popup Interactive Card -->
+            <div class="mock-card" id="preview-desktop">
+              <div class="mock-glare"></div>
+              <div class="mock-head">
+                <div class="mock-brand">
+                  <img src="./assets/logo.svg" alt="" />
+                  <strong>Origin uBlock Pro</strong>
+                </div>
+                <span class="mock-pill" id="mockStatusPill">
+                  <span class="mock-pill-dot"></span>
+                  <span data-i18n="mockProtected" id="mockPillText">Protected</span>
+                </span>
+              </div>
+
+              <div class="mock-status">
+                <div>
+                  <div class="mock-status-title" id="mockHeading" data-i18n="mockHeading">You are protected</div>
+                  <div class="mock-host">news.example.com</div>
+                </div>
+                <button type="button" class="mock-power" id="mockPowerBtn" aria-label="Toggle protection demo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <path d="M12 3v8" />
+                    <path d="M18.36 6.64a9 9 0 1 1-12.73 0" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="mock-modes" role="group" aria-label="Protection level demo">
+                <button type="button" class="mock-mode-btn" data-mode="basic" data-i18n="modeBasic">Basic</button>
+                <button type="button" class="mock-mode-btn active" data-mode="optimal" data-i18n="modeOptimal">Optimal</button>
+                <button type="button" class="mock-mode-btn" data-mode="complete" data-i18n="modeComplete">Complete</button>
+              </div>
+
+              <div class="mock-stats">
+                <div class="mock-stat">
+                  <small data-i18n="mockStat1">Active filter lists</small>
+                  <strong id="mockStatLists">12</strong>
+                </div>
+                <div class="mock-stat">
+                  <small data-i18n="mockStat2">Privacy shield</small>
+                  <strong id="mockStatShield" data-i18n="mockStat2Val">Always on</strong>
+                </div>
+              </div>
+
+              <div class="mock-hint" data-i18n="mockInteractiveHint">
+                Try clicking the power button or switching protection modes above.
+              </div>
+            </div>
+
+            <!-- Android App Preview Card -->
+            <div class="mock-card mock-android is-hidden" id="preview-android">
+              <div class="mock-glare"></div>
+              <div class="mock-head">
+                <div class="mock-brand">
+                  <img src="./assets/logo.svg" alt="" />
+                  <strong>Origin uBlock · Android</strong>
+                </div>
+                <span class="mock-pill">
+                  <span class="mock-pill-dot"></span>
+                  <span data-i18n="mockAndroidBadge">Active</span>
+                </span>
+              </div>
+
+              <div class="mock-status">
+                <div>
+                  <div class="mock-status-title" data-i18n="mockAndroidHeading">Device-wide shield active</div>
+                  <div class="mock-host" data-i18n="mockAndroidSub">All apps &amp; mobile browsers protected</div>
+                </div>
+                <div class="mock-power">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="android-rows">
+                <div class="android-row">
+                  <span data-i18n="mockAndRow1">Ad &amp; tracker blocking across apps</span>
+                  <strong data-i18n="mockOnTag">On</strong>
+                </div>
+                <div class="android-row">
+                  <span data-i18n="mockAndRow2">Vietnamese &amp; global filter packs</span>
+                  <strong data-i18n="mockUnlockedTag">Unlocked</strong>
+                </div>
+                <div class="android-row">
+                  <span data-i18n="mockAndRow3">Per-app exclusion controls</span>
+                  <strong data-i18n="mockUnlockedTag2">Unlocked</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Strip -->
+    <section class="proof-strip">
+      <div class="container proof-grid">
+        <div class="proof-item">
+          <div class="proof-value">130/130</div>
+          <div class="proof-label" data-i18n="proof1Label">Default blocking test score</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-value">18+</div>
+          <div class="proof-label" data-i18n="proof2Label">Vietnam &amp; global filter lists</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-value">0</div>
+          <div class="proof-label" data-i18n="proof3Label">Personal data collected</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-value">100%</div>
+          <div class="proof-label" data-i18n="proof4Label">Free &amp; unlocked features</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="featEyebrow">Key Capabilities</span>
+          <h2 data-i18n="featTitle">Clean pages. Quiet apps. Zero tracking.</h2>
+          <p data-i18n="featSubtitle">
+            Built for effortless everyday protection — simple right out of the box, flexible whenever you want finer control.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card" data-tilt>
+            <div class="feature-icon tone-teal">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+                <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="f1Title">Stop Ads &amp; Pop-ups Instantly</h3>
+            <p data-i18n="f1Desc">
+              Removes intrusive banners, video pre-rolls, redirects, and misleading links before they slow down your screen.
+            </p>
+          </article>
+
+          <article class="feature-card" data-tilt>
+            <div class="feature-icon tone-indigo">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect width="16" height="10" x="4" y="11" rx="2.5" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.9" />
+                <path d="M8 11V7.5a4 4 0 0 1 8 0V11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                <circle cx="12" cy="16" r="1.4" fill="currentColor" />
+              </svg>
+            </div>
+            <h3 data-i18n="f2Title">Clean Links &amp; Block Trackers</h3>
+            <p data-i18n="f2Desc">
+              Stops hidden trackers from profiling your habits and automatically strips tracking tags when you open or share URLs.
+            </p>
+          </article>
+
+          <article class="feature-card" data-tilt>
+            <div class="feature-icon tone-emerald">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="6" y="2" width="12" height="20" rx="2.5" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.9" />
+                <path d="M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="f3Title">Full-Device Android App</h3>
+            <p data-i18n="f3Desc">
+              Protects your Android phone across browsers and installed apps alike — choose exactly which apps filter or bypass, with zero fees.
+            </p>
+          </article>
+
+          <article class="feature-card" data-tilt>
+            <div class="feature-icon tone-amber">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.9" />
+                <path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="f4Title">1-Click Toggle &amp; Timed Pause</h3>
+            <p data-i18n="f4Desc">
+              Pause protection on any site for 5, 15, or 30 minutes, or switch between Basic, Optimal, and Complete protection anytime.
+            </p>
+          </article>
+
+          <article class="feature-card" data-tilt>
+            <div class="feature-icon tone-rose">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3 12s3.5-6.5 9-6.5S21 12 21 12s-3.5 6.5-9 6.5S3 12 3 12Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+                <circle cx="12" cy="12" r="2.7" stroke="currentColor" stroke-width="1.9" />
+                <path d="M4 4l16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 data-i18n="f5Title">Hide Any Annoying Element</h3>
+            <p data-i18n="f5Desc">
+              Point and remove floating widgets, sticky banners, or distracting page blocks in one click with zero setup.
+            </p>
+          </article>
+
+          <article class="feature-card" data-tilt>
+            <div class="feature-icon tone-violet">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 7h16M4 17h16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                <circle cx="9" cy="7" r="2.5" fill="var(--card)" stroke="currentColor" stroke-width="2" />
+                <circle cx="15" cy="17" r="2.5" fill="var(--card)" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </div>
+            <h3 data-i18n="f6Title">Light/Dark &amp; Bilingual UI</h3>
+            <p data-i18n="f6Desc">
+              Built-in Vietnamese and global filter sets, trusted site lists, Light &amp; Dark themes, and instant English / Vietnamese switching.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Quick Install -->
+    <section class="section alt" id="install">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="instEyebrow">Get Started</span>
+          <h2 data-i18n="instTitle">Ready in under a minute</h2>
+          <p data-i18n="instSubtitle">
+            Whether you browse on desktop or phone, installation takes just a few taps — no account required.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="s1Title">Choose your platform</h3>
+            <p data-i18n="s1Desc">
+              Install directly from Chrome Web Store or Microsoft Edge Add-ons on desktop, or download the verified Android APK above.
+            </p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="s2Title">Enable protection in 1 tap</h3>
+            <p data-i18n="s2Desc">
+              Recommended rulesets for Vietnamese and international websites are already turned on — just pin the icon or tap Enable on Android.
+            </p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="s3Title">Browse freely on your terms</h3>
+            <p data-i18n="s3Desc">
+              Add trusted sites or excluded apps anytime. Every filter decision happens privately right on your own device.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Promise -->
+    <section class="section" id="privacy">
+      <div class="container privacy-box">
+        <div>
+          <span class="eyebrow" data-i18n="privEyebrow">Privacy Promise</span>
+          <h2 data-i18n="privTitle">100% private by design</h2>
+          <p class="lead-p" data-i18n="privDesc">
+            Origin uBlock Pro works entirely on your own device across both browser and Android. No sign-in required, no browsing history logged, and never any hidden data transmission.
+          </p>
+          <div class="privacy-cta-row">
+            <a class="btn btn-secondary" href="./privacy/">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+              </svg>
+              <span data-i18n="privLink">Read Full Privacy Policy</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <ul class="priv-list">
+          <li>
+            <span class="priv-check" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4.5 10.5 8 14l7.5-7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong data-i18n="privItem1">No user accounts or subscriptions</strong>
+              <small data-i18n="privSub1">Every feature on desktop and Android is unlocked free.</small>
+            </div>
+          </li>
+          <li>
+            <span class="priv-check" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4.5 10.5 8 14l7.5-7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong data-i18n="privItem2">No browsing history collected</strong>
+              <small data-i18n="privSub2">We never log the websites or apps you use.</small>
+            </div>
+          </li>
+          <li>
+            <span class="priv-check" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4.5 10.5 8 14l7.5-7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong data-i18n="privItem3">No hidden background tracking</strong>
+              <small data-i18n="privSub3">Zero telemetry, zero external analytics scripts.</small>
+            </div>
+          </li>
+          <li>
+            <span class="priv-check" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M4.5 10.5 8 14l7.5-7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong data-i18n="privItem4">All settings stay on your device</strong>
+              <small data-i18n="privSub4">Your trusted sites and custom lists remain strictly local.</small>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section alt" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="faqEyebrow">Questions &amp; Answers</span>
+          <h2 data-i18n="faqTitle">Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq1Q">Are all features on Android APK and Browser Extensions free?</summary>
+            <p data-i18n="faq1A">
+              Yes. Both the browser extensions and the Android app are 100% free with every protection mode, custom list, and privacy shield unlocked — sustained solely by optional community donations.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">How do I install the Android APK safely?</summary>
+            <p data-i18n="faq2A">
+              Tap "Download Android APK (v1.0.1)" above, open the downloaded file, allow installation from your browser if prompted, then tap Enable Shield once inside the app to activate device-wide filtering.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Does the Android app drain battery or slow down connections?</summary>
+            <p data-i18n="faq3A">
+              No. Filtering happens directly on your phone using compact local lookup tables without routing your traffic through remote third-party servers, so speeds stay fast and battery impact remains minimal.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">What if a website breaks or I want to support a creator?</summary>
+            <p data-i18n="faq4A">
+              You can click the power switch or set a 5/15/30-minute pause timer for any specific site, or exclude individual Android apps in one tap from the Exceptions tab.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="support-banner">
+          <div class="support-copy">
+            <span class="eyebrow" data-i18n="supEyebrow">Community &amp; Support</span>
+            <h2 data-i18n="supTitle">Support independent development</h2>
+            <p data-i18n="supDesc">
+              Origin uBlock Pro is free for everyone. If it keeps your browsing faster and cleaner every day, you can support updates via PayPal, VietinBank, or USDT anytime.
+            </p>
+          </div>
+          <div class="support-actions">
+            <a
+              class="btn btn-donate"
+              href="https://theloi.io.vn/pay/?tl_lang=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+                <line x1="6" x2="6" y1="2" y2="4" />
+                <line x1="10" x2="10" y1="2" y2="4" />
+                <line x1="14" x2="14" y1="2" y2="4" />
+              </svg>
+              <span data-i18n="btnDonate">Take my coffee · Donate</span>
+            </a>
+
+            <a
+              class="btn btn-secondary"
+              href="https://github.com/lowji194/Origin-uBlock/issues"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <line x1="12" x2="12" y1="8" y2="12" />
+                <circle cx="12" cy="16" r="0.6" fill="currentColor" />
+              </svg>
+              <span data-i18n="btnReport">Report an Issue</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-left">
+          <img src="./assets/logo.svg" alt="" class="footer-logo" />
+          <strong>Origin uBlock Pro</strong>
+        </div>
+        <p class="footer-tagline" data-i18n="footerTagline">
+          Fast, private ad blocking &amp; privacy shield for Chrome, Edge, and Android — crafted by The Loi Nguyen.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footerColDownloads">Downloads</h4>
+        <a href="https://chromewebstore.google.com/detail/jfmpfneogfhofhiaioipbccfeccbmckj" target="_blank" rel="noopener noreferrer" data-i18n="btnChrome">Add to Chrome</a>
+        <a href="https://microsoftedge.microsoft.com/addons/detail/lpmfdkfehgbbnggnpnlngjmbadagbmgb" target="_blank" rel="noopener noreferrer" data-i18n="btnEdge">Add to Edge</a>
+        <a href="https://addons.mozilla.org/en-US/firefox/addon/origin-ublock-pro/" target="_blank" rel="noopener noreferrer" data-i18n="btnFirefox">Add to Firefox</a>
+        <a href="./download-apk.php" download="Origin-uBlock-v1.0.1.apk" data-i18n="footerApkLink">Android APK (v1.0.1)</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footerColResources">Resources</h4>
+        <a href="./privacy/" data-i18n="navPolicy">Privacy Policy</a>
+        <a href="https://theloi.io.vn/pay/?tl_lang=en" target="_blank" rel="noopener noreferrer" data-i18n="footerDonate">Donate (PayPal · Bank · USDT)</a>
+        <a href="https://github.com/lowji194/Origin-uBlock/issues" target="_blank" rel="noopener noreferrer" data-i18n="btnReport">Report an Issue</a>
+        <a href="https://theloi.dev" target="_blank" rel="noopener noreferrer">theloi.dev</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js?v=20261226a"></script>
+</body>
+</html>
